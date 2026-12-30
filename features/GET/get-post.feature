@@ -1,9 +1,14 @@
 
 Feature: GET Post API
 
-  Scenario: Successfully retrieve a post
-    Given I have the GET API endpoint for post 1
-    When I send a GET request
-    Then the response status code should be 200
-    And the response should contain post ID 1
-    And the response title should not be empty
+  Scenario Outline: <scenario> GET post
+    Given I configure a GET request for the <scenario> scenario with post ID <postId>, title "<title>", body "<body>", and user ID <userId>
+    When the request is sent
+    Then the response status code should be <status>
+    And the response body should match the <scenario> scenario data
+
+    Examples:
+      | scenario | postId | title | body | userId | status |
+      | positive | 1      |       |      | 0      | 200    |
+      | negative | 1      |       |      | 0      | 404    |
+
