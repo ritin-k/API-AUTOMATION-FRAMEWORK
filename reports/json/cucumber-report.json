@@ -1,0 +1,300 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "get-post-api;successfully-retrieve-a-post",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Successfully retrieve a post",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 55670000
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 191700
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I have the GET API endpoint for post 1",
+            "match": {
+              "location": "features\\step-definitions\\get.steps.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 758266400
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I send a GET request",
+            "match": {
+              "location": "features\\step-definitions\\get.steps.ts:9"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1836000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "the response status code should be 200",
+            "match": {
+              "location": "features\\step-definitions\\get.steps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3192199
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "the response should contain post ID 1",
+            "match": {
+              "location": "features\\step-definitions\\get.steps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3168500
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the response title should not be empty",
+            "match": {
+              "location": "features\\step-definitions\\get.steps.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4172199
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "get-post-api",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "GET Post API",
+    "tags": [],
+    "uri": "features\\GET\\get-post.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "post-create-post-api;successfully-create-a-new-post",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successfully create a new post",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2094900
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 291199
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I have the POST API endpoint",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5415479000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I send a POST request with new post details",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:9"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 361299
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "the response status code should be 201",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:19"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3093000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the response should contain the created post title",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4180599
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "the response should contain the created post ID",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4870500
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "post-create-post-api;successfully-not-create-a-new-post",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Successfully not create a new post",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4065000
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 92000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "I have the POST API endpoint",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 638943600
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I send a POST request with new post details",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:9"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 156299
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the response status code should be 201",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:19"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2047599
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "the response should contain the created post title",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2342699
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "the response should contain the created post ID",
+            "match": {
+              "location": "features\\step-definitions\\post.steps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4628799
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "post-create-post-api",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "POST Create Post API",
+    "tags": [],
+    "uri": "features\\POST\\create-post.feature"
+  }
+]
