@@ -53,9 +53,9 @@ jobs:
           SUITE: ${{ github.event.inputs.choice || 'Full_Suite' }}
         run: |
           if [ "$SUITE" = "Full_Suite" ]; then
-            npm test
+            npx cucumber-js
           else
-            npm test -- "features/$SUITE"
+            npx cucumber-js "features/$SUITE"
           fi
 
       - name: Upload test reports
